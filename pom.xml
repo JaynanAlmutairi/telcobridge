@@ -12,7 +12,7 @@
 	<artifactId>telcobridge</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
 	<name>telcobridge</name>
-	<description/>
+	<description>Integration middleware connecting BSS, OSS and partner systems using Java, Spring Boot and RabbitMQ</description>
 	<url/>
 	<licenses>
 		<license/>
