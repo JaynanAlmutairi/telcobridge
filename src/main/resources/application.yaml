@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: telcobridge
+  rabbitmq:
+    host: localhost
+    port: 5672
+    username: telco
+    password: telco
+
+management:
+  endpoint:
+    health:
+      show-details: always
